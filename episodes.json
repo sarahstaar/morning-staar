@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Monday 30 November: Spain swings right, Tesla Robotaxi hints for Europe, Cygnus heads to the ISS",
+    "summary": "Spain's conservatives and Vox win a majority as Sánchez concedes, firmware hints at Tesla Robotaxi zones in nine European cities, and Cygnus launches to the space station. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-30.mp3",
+    "bytes": 2238972,
+    "seconds": 280,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-11-29",
     "title": "Sunday 29 November: Tesla buys EMAG, Google wants more SpaceX compute, Spain votes",
     "summary": "Tesla moves to buy German robot-parts maker EMAG, Google eyes more SpaceX computing power, Cygnus launches to the ISS and Spain holds a snap election. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-01.mp3",
     "bytes": 2360389,
     "seconds": 295,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-10-31",
-    "title": "Saturday 31 October: Mistral's open giant, an October market sell-off, and the EU's new parcel fee",
-    "summary": "Tesla's Cybercab safety deadline and the new Roadster cockpit, Mistral Large 4 released as open weights, a brutal end-of-October sell-off, the EU's two-euro parcel fee, Moonshots episode 306, a sunny dry day in the Manche and a thought from Isaac Asimov. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-10-31.mp3",
-    "bytes": 2491212,
-    "seconds": 311,
     "voice": "Alice"
   }
 ]
