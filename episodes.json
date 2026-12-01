@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Tuesday 1 December: Anthropic slows down, FSD v15 first look, Sarkozy loses appeal",
+    "summary": "Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-01.mp3",
+    "bytes": 2203627,
+    "seconds": 275,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-11-30",
     "title": "Monday 30 November: Spain swings right, Tesla Robotaxi hints for Europe, Cygnus heads to the ISS",
     "summary": "Spain's conservatives and Vox win a majority as Sánchez concedes, firmware hints at Tesla Robotaxi zones in nine European cities, and Cygnus launches to the space station. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-02.mp3",
     "bytes": 2570414,
     "seconds": 321,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-01",
-    "title": "Sunday 1 November: Tesla's FSD referral reboot, Burnham on slavery apology, and Poland's court crisis",
-    "summary": "Tesla's new FSD-based referral programme, Gwynne Shotwell's SpaceX share gift, AI money worries for neoclouds and Meta, Burnham open to a slavery apology, Poland's constitutional crisis and France's protests, a sunny All Saints' Day in the Manche and a thought from Stephen Hawking. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-01.mp3",
-    "bytes": 2360389,
-    "seconds": 295,
     "voice": "Alice"
   }
 ]
