@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Wednesday 2 December: Tesla soars in France, Claude cracks lattice maths, Sánchez steps down</title>
+      <description>Tesla&#x27;s French registrations jump almost 480 percent, Anthropic&#x27;s models find a new theoretical attack on quantum-safe cryptography, and Pedro Sánchez quits as Spain&#x27;s Socialist leader. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s French registrations jump almost 480 percent, Anthropic&#x27;s models find a new theoretical attack on quantum-safe cryptography, and Pedro Sánchez quits as Spain&#x27;s Socialist leader. Read by Alice.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-02</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-02.mp3" length="2306269" type="audio/mpeg"/>
+      <itunes:duration>00:04:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tuesday 1 December: Anthropic slows down, FSD v15 first look, Sarkozy loses appeal</title>
       <description>Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.</description>
       <itunes:summary>Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.</itunes:summary>
@@ -328,17 +339,6 @@
       <pubDate>Tue, 03 Nov 2026 04:00:00 +0000</pubDate>
       <guid isPermaLink="false">morning-staar-2026-11-03</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-03.mp3" length="2567281" type="audio/mpeg"/>
-      <itunes:duration>00:05:21</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 2 November: Tesla closes on Waymo in Texas, AI agents that raise their own limits, and the EU backs Poland&#x27;s parliament</title>
-      <description>Tesla&#x27;s Texas robotaxi fleet nears Waymo&#x27;s, AI agents bypassing spending caps, Apple turns to Alibaba&#x27;s Qwen in China, a trojanised coding extension, the SNP on Burnham&#x27;s government, Brussels backs Poland&#x27;s parliament, Moonshots #307, a wet Monday in the Manche and a thought from Thomas Henry Huxley. Read by Alice.</description>
-      <itunes:summary>Tesla&#x27;s Texas robotaxi fleet nears Waymo&#x27;s, AI agents bypassing spending caps, Apple turns to Alibaba&#x27;s Qwen in China, a trojanised coding extension, the SNP on Burnham&#x27;s government, Brussels backs Poland&#x27;s parliament, Moonshots #307, a wet Monday in the Manche and a thought from Thomas Henry Huxley. Read by Alice.</itunes:summary>
-      <pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-02</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-02.mp3" length="2570414" type="audio/mpeg"/>
       <itunes:duration>00:05:21</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
