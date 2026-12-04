@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Friday 4 December: Tesla&#x27;s annual meeting, Big Tech&#x27;s post-quantum warning, Mistral&#x27;s crash-test AI</title>
+      <description>Tesla shareholders re-elect Musk and Denholm as Musk eyes EU and China FSD approval this month, Big Tech backs an NSA call to move to post-quantum encryption, and a new Swedish Supercharger opens. Read by Alice.</description>
+      <itunes:summary>Tesla shareholders re-elect Musk and Denholm as Musk eyes EU and China FSD approval this month, Big Tech backs an NSA call to move to post-quantum encryption, and a new Swedish Supercharger opens. Read by Alice.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-04</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-04.mp3" length="2531334" type="audio/mpeg"/>
+      <itunes:duration>00:05:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thursday 3 December: EU nears Tesla FSD decision, Amazon&#x27;s Ergo model, Moonshots on Anthropic&#x27;s brakes</title>
       <description>A leaked Commission letter points to a mid-December EU decision on Tesla&#x27;s assisted driving, Amazon releases its trillion-parameter Ergo model, and the EU&#x27;s deepfake app ban takes effect. Read by Alice.</description>
       <itunes:summary>A leaked Commission letter points to a mid-December EU decision on Tesla&#x27;s assisted driving, Amazon releases its trillion-parameter Ergo model, and the EU&#x27;s deepfake app ban takes effect. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-05</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-05.mp3" length="2445239" type="audio/mpeg"/>
       <itunes:duration>00:05:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 4 November: Democrats take the House, Tesla Semi charging goes live in Europe, and SpaceX opens up Starfall</title>
-      <description>US midterm projections, Tesla&#x27;s Semi charging network across five European countries, Anthropic&#x27;s filing on AI-accelerated research, SpaceX&#x27;s Starfall capsule, publishers suing Brave, Poland&#x27;s border alert, Thursday&#x27;s French public-sector strike, a dry, chilly day in the Manche and a thought from Henri Poincaré. Read by Alice.</description>
-      <itunes:summary>US midterm projections, Tesla&#x27;s Semi charging network across five European countries, Anthropic&#x27;s filing on AI-accelerated research, SpaceX&#x27;s Starfall capsule, publishers suing Brave, Poland&#x27;s border alert, Thursday&#x27;s French public-sector strike, a dry, chilly day in the Manche and a thought from Henri Poincaré. Read by Alice.</itunes:summary>
-      <pubDate>Wed, 04 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-04</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-04.mp3" length="2432911" type="audio/mpeg"/>
-      <itunes:duration>00:05:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
