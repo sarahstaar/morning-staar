@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Saturday 5 December: Tesla–SpaceX merger doubts, Bitcoin's quantum slump, OpenAI misses its target",
+    "summary": "Tesla and SpaceX shares slip as no merger deal is agreed, Bitcoin falls to its lowest in nearly three years on quantum fears, and OpenAI's revenue falls short of target. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-05.mp3",
+    "bytes": 2255276,
+    "seconds": 282,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-04",
     "title": "Friday 4 December: Tesla's annual meeting, Big Tech's post-quantum warning, Mistral's crash-test AI",
     "summary": "Tesla shareholders re-elect Musk and Denholm as Musk eyes EU and China FSD approval this month, Big Tech backs an NSA call to move to post-quantum encryption, and a new Swedish Supercharger opens. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-06.mp3",
     "bytes": 2625764,
     "seconds": 328,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-05",
-    "title": "Thursday 5 November: Cybercab's European tour begins, Claude finds Xen flaws, and Europe rehearses a Ukraine force",
-    "summary": "Tesla's Cybercab opens its twelve-stop European tour in Zürich, Claude uncovers critical Xen hypervisor bugs, OpenAI's exploit-hunting pipeline, SpaceX's data-centre ambitions, Europe's Koalicja exercise in Poland, the Bank of England decision, a dry, chilly day in the Manche and a thought from Marie Curie. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-05.mp3",
-    "bytes": 2445239,
-    "seconds": 306,
     "voice": "Alice"
   }
 ]
