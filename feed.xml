@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Sunday 6 December: Tesla recall petition rejected, AI labs fast-track new encryption, Nvidia stumbles</title>
+      <description>US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.</description>
+      <itunes:summary>US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-06</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-06.mp3" length="2325878" type="audio/mpeg"/>
+      <itunes:duration>00:04:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Saturday 5 December: Tesla–SpaceX merger doubts, Bitcoin&#x27;s quantum slump, OpenAI misses its target</title>
       <description>Tesla and SpaceX shares slip as no merger deal is agreed, Bitcoin falls to its lowest in nearly three years on quantum fears, and OpenAI&#x27;s revenue falls short of target. Read by Alice.</description>
       <itunes:summary>Tesla and SpaceX shares slip as no merger deal is agreed, Bitcoin falls to its lowest in nearly three years on quantum fears, and OpenAI&#x27;s revenue falls short of target. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-07</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-07.mp3" length="2444403" type="audio/mpeg"/>
       <itunes:duration>00:05:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday 6 November: Tesla&#x27;s Berlin engineering centre, AI stocks slump, Bank of England raises rates</title>
-      <description>Tesla opens a new engineering centre in Berlin, AI stocks slide after the midterms, and the Bank of England raises rates to four per cent. Read by Alice.</description>
-      <itunes:summary>Tesla opens a new engineering centre in Berlin, AI stocks slide after the midterms, and the Bank of England raises rates to four per cent. Read by Alice.</itunes:summary>
-      <pubDate>Fri, 06 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-06</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-06.mp3" length="2625764" type="audio/mpeg"/>
-      <itunes:duration>00:05:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

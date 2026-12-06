@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Sunday 6 December: Tesla recall petition rejected, AI labs fast-track new encryption, Nvidia stumbles",
+    "summary": "US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-06.mp3",
+    "bytes": 2325878,
+    "seconds": 291,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-05",
     "title": "Saturday 5 December: Tesla–SpaceX merger doubts, Bitcoin's quantum slump, OpenAI misses its target",
     "summary": "Tesla and SpaceX shares slip as no merger deal is agreed, Bitcoin falls to its lowest in nearly three years on quantum fears, and OpenAI's revenue falls short of target. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-07.mp3",
     "bytes": 2444403,
     "seconds": 306,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "Friday 6 November: Tesla's Berlin engineering centre, AI stocks slump, Bank of England raises rates",
-    "summary": "Tesla opens a new engineering centre in Berlin, AI stocks slide after the midterms, and the Bank of England raises rates to four per cent. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-06.mp3",
-    "bytes": 2625764,
-    "seconds": 328,
     "voice": "Alice"
   }
 ]
