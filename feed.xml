@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Monday 7 December: Cybercab heads for Miami, record Channel crossings, Starship Flight 16 lined up</title>
+      <description>Tesla teases Cybercab rides in Miami, a record 823 people cross the Channel in a day, and SpaceX lines up Starship Flight 16 — plus Moonshots EP #319. Read by Alice.</description>
+      <itunes:summary>Tesla teases Cybercab rides in Miami, a record 823 people cross the Channel in a day, and SpaceX lines up Starship Flight 16 — plus Moonshots EP #319. Read by Alice.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-07</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-07.mp3" length="2312951" type="audio/mpeg"/>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sunday 6 December: Tesla recall petition rejected, AI labs fast-track new encryption, Nvidia stumbles</title>
       <description>US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.</description>
       <itunes:summary>US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-08</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-08.mp3" length="2592356" type="audio/mpeg"/>
       <itunes:duration>00:05:24</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Saturday 7 November: Tesla to end Cybertruck production, Starship gets a date, Europe rebuffs Trump on security</title>
-      <description>Musk says Cybertruck production will wind down in mid-2027 to make room for Cybercab, SpaceX targets 13 November for Starship Flight 15, and the EU pushes back on a US–Russia deal covering all of Europe. Read by Alice.</description>
-      <itunes:summary>Musk says Cybertruck production will wind down in mid-2027 to make room for Cybercab, SpaceX targets 13 November for Starship Flight 15, and the EU pushes back on a US–Russia deal covering all of Europe. Read by Alice.</itunes:summary>
-      <pubDate>Sat, 07 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-07</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-07.mp3" length="2444403" type="audio/mpeg"/>
-      <itunes:duration>00:05:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

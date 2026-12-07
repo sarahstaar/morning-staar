@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Monday 7 December: Cybercab heads for Miami, record Channel crossings, Starship Flight 16 lined up",
+    "summary": "Tesla teases Cybercab rides in Miami, a record 823 people cross the Channel in a day, and SpaceX lines up Starship Flight 16 — plus Moonshots EP #319. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-07.mp3",
+    "bytes": 2312951,
+    "seconds": 289,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-06",
     "title": "Sunday 6 December: Tesla recall petition rejected, AI labs fast-track new encryption, Nvidia stumbles",
     "summary": "US regulators reject a Tesla sudden-acceleration recall petition, Anthropic and OpenAI pledge post-quantum security by mid-2027, and Nvidia shares slide after a delayed filing. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-08.mp3",
     "bytes": 2592356,
     "seconds": 324,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-07",
-    "title": "Saturday 7 November: Tesla to end Cybertruck production, Starship gets a date, Europe rebuffs Trump on security",
-    "summary": "Musk says Cybertruck production will wind down in mid-2027 to make room for Cybercab, SpaceX targets 13 November for Starship Flight 15, and the EU pushes back on a US–Russia deal covering all of Europe. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-07.mp3",
-    "bytes": 2444403,
-    "seconds": 306,
     "voice": "Alice"
   }
 ]
