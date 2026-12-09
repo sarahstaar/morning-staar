@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Wednesday 9 December: Tesla Holiday Update, AfD wins Saxony-Anhalt, NYT sues over Grok</title>
+      <description>Tesla&#x27;s 2026 Holiday Update brings FSD v15 and Grok upgrades, Germany&#x27;s AfD wins its first state premiership, and the New York Times sues SpaceX&#x27;s AI unit over Grok. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s 2026 Holiday Update brings FSD v15 and Grok upgrades, Germany&#x27;s AfD wins its first state premiership, and the New York Times sues SpaceX&#x27;s AI unit over Grok. Read by Alice.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-09</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-09.mp3" length="2331765" type="audio/mpeg"/>
+      <itunes:duration>00:04:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tuesday 8 December: Tesla–SpaceX merger off, Roman telescope&#x27;s first images, UK sets under-16 social media ban date</title>
       <description>Tesla and SpaceX end merger talks and Tesla shares drop about 10%, NASA&#x27;s Roman Space Telescope shows its first images, and the UK confirms its under-16 social media ban starts in May 2027. Read by Alice.</description>
       <itunes:summary>Tesla and SpaceX end merger talks and Tesla shares drop about 10%, NASA&#x27;s Roman Space Telescope shows its first images, and the UK confirms its under-16 social media ban starts in May 2027. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-10</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-10.mp3" length="2256737" type="audio/mpeg"/>
       <itunes:duration>00:04:42</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 9 November: Cybertruck extra shift, Anthropic&#x27;s $3.4B gas power deal, NASA picks Starship for Moon comms</title>
-      <description>Tesla adds a Cybertruck shift to clear its backlog, Anthropic buys 1.7 GW of gas generators, NASA picks Starship for a 2028 Moon communications mission, plus Remembrance Sunday and a dry, cloudy Monday forecast. Read by Alice.</description>
-      <itunes:summary>Tesla adds a Cybertruck shift to clear its backlog, Anthropic buys 1.7 GW of gas generators, NASA picks Starship for a 2028 Moon communications mission, plus Remembrance Sunday and a dry, cloudy Monday forecast. Read by Alice.</itunes:summary>
-      <pubDate>Mon, 09 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-09</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-09.mp3" length="2313160" type="audio/mpeg"/>
-      <itunes:duration>00:04:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

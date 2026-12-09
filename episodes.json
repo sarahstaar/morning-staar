@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Wednesday 9 December: Tesla Holiday Update, AfD wins Saxony-Anhalt, NYT sues over Grok",
+    "summary": "Tesla's 2026 Holiday Update brings FSD v15 and Grok upgrades, Germany's AfD wins its first state premiership, and the New York Times sues SpaceX's AI unit over Grok. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-09.mp3",
+    "bytes": 2331765,
+    "seconds": 291,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-08",
     "title": "Tuesday 8 December: Tesla–SpaceX merger off, Roman telescope's first images, UK sets under-16 social media ban date",
     "summary": "Tesla and SpaceX end merger talks and Tesla shares drop about 10%, NASA's Roman Space Telescope shows its first images, and the UK confirms its under-16 social media ban starts in May 2027. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-10.mp3",
     "bytes": 2256737,
     "seconds": 282,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-09",
-    "title": "Monday 9 November: Cybertruck extra shift, Anthropic's $3.4B gas power deal, NASA picks Starship for Moon comms",
-    "summary": "Tesla adds a Cybertruck shift to clear its backlog, Anthropic buys 1.7 GW of gas generators, NASA picks Starship for a 2028 Moon communications mission, plus Remembrance Sunday and a dry, cloudy Monday forecast. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-09.mp3",
-    "bytes": 2313160,
-    "seconds": 289,
     "voice": "Alice"
   }
 ]
