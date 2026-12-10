@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Thursday 10 December: Cybercab hits Miami, BepiColombo splits at Mercury, UK cyber plan</title>
+      <description>Tesla&#x27;s Cybercab rides launch in Miami as the shares slide, the UK&#x27;s competition watchdog probes Meta over WhatsApp AI, BepiColombo&#x27;s two orbiters separate at Mercury, and Britain unveils a National Cyber Action Plan. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s Cybercab rides launch in Miami as the shares slide, the UK&#x27;s competition watchdog probes Meta over WhatsApp AI, BepiColombo&#x27;s two orbiters separate at Mercury, and Britain unveils a National Cyber Action Plan. Read by Alice.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-10</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-10.mp3" length="2351198" type="audio/mpeg"/>
+      <itunes:duration>00:04:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wednesday 9 December: Tesla Holiday Update, AfD wins Saxony-Anhalt, NYT sues over Grok</title>
       <description>Tesla&#x27;s 2026 Holiday Update brings FSD v15 and Grok upgrades, Germany&#x27;s AfD wins its first state premiership, and the New York Times sues SpaceX&#x27;s AI unit over Grok. Read by Alice.</description>
       <itunes:summary>Tesla&#x27;s 2026 Holiday Update brings FSD v15 and Grok upgrades, Germany&#x27;s AfD wins its first state premiership, and the New York Times sues SpaceX&#x27;s AI unit over Grok. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-11</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-11.mp3" length="2421835" type="audio/mpeg"/>
       <itunes:duration>00:05:03</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 10 November: Cybertruck waits stretch to spring, Anthropic&#x27;s Claude Fable 5.2 and IPO filing, Starship double-catch set for Friday</title>
-      <description>Cyberbeast deliveries slip to early 2027, Anthropic launches Claude Fable 5.2 and details its Nasdaq listing, Starship Flight 15 targets Friday the 13th, plus the Booker Prize and a wet morning in Bourgvallées. Read by Alice.</description>
-      <itunes:summary>Cyberbeast deliveries slip to early 2027, Anthropic launches Claude Fable 5.2 and details its Nasdaq listing, Starship Flight 15 targets Friday the 13th, plus the Booker Prize and a wet morning in Bourgvallées. Read by Alice.</itunes:summary>
-      <pubDate>Tue, 10 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-10</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-10.mp3" length="2256737" type="audio/mpeg"/>
-      <itunes:duration>00:04:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
