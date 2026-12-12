@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Saturday 12 December: Tesla's EU FSD vote, Anthropic raises AI risk rating, Claude spots a dwarf planet",
+    "summary": "Tesla steadies after a bruising week ahead of an EU vote on Full Self-Driving, Anthropic raises its own catastrophic-risk ratings, and Claude finds a dwarf-planet candidate in old NASA data. Plus Friday's TSLA close, Bitcoin, and a new Moonshots episode. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-12.mp3",
+    "bytes": 2645441,
+    "seconds": 331,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-11",
     "title": "Friday 11 December: $5 Cybercab rides in Miami, Gemini agents go global, EU agrees the digital euro",
     "summary": "Tesla's Cybercab launches with flat $5 fares in Miami, Google opens its Gemini agent to organisations worldwide, China's Tianwen-2 samples an asteroid, and the EU agrees the law for a digital euro. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-13.mp3",
     "bytes": 2223298,
     "seconds": 278,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-12",
-    "title": "Thursday 12 November: Cybertruck production extended, Finland approves Tesla Assisted Driving, Starship double-catch attempt Friday",
-    "summary": "Cybertruck production runs to late summer 2027, Finland becomes the 11th European country to approve Tesla Assisted Driving, DeepMind verifies Signal's encryption, Starship Flight 15 gets ready for a double catch, and Spain holds its first general strike in 14 years. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-12.mp3",
-    "bytes": 2186313,
-    "seconds": 273,
     "voice": "Alice"
   }
 ]
