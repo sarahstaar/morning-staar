@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Sunday 13 December: Tesla Holiday Update, GPT-6.3 Astra, Puigdemont returns",
+    "summary": "Tesla's Holiday Update reaches owners and FSD heads to South America, OpenAI launches GPT-6.3 Astra, and Puigdemont returns to the Catalan parliament. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-13.mp3",
+    "bytes": 2121943,
+    "seconds": 265,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-12",
     "title": "Saturday 12 December: Tesla's EU FSD vote, Anthropic raises AI risk rating, Claude spots a dwarf planet",
     "summary": "Tesla steadies after a bruising week ahead of an EU vote on Full Self-Driving, Anthropic raises its own catastrophic-risk ratings, and Claude finds a dwarf-planet candidate in old NASA data. Plus Friday's TSLA close, Bitcoin, and a new Moonshots episode. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-14.mp3",
     "bytes": 2364155,
     "seconds": 295,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-13",
-    "title": "Friday 13 November: Tesla–SpaceX merger talks advance, nonprofits sue AI labs, Starship double-catch attempt tonight",
-    "summary": "Tesla and SpaceX merger talks move forward with a possible December announcement, nonprofits sue the big AI labs to halt frontier models, Starship Flight 15 goes for a double catch, and Europe's leaders meet in Dublin. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-13.mp3",
-    "bytes": 2223298,
-    "seconds": 278,
     "voice": "Alice"
   }
 ]
