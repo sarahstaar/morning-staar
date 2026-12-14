@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Monday 14 December: Tesla FSD v15.1.1, Anthropic's user survey, Belgium's government collapses",
+    "summary": "Tesla's FSD v15.1.1 reaches owners, Anthropic's survey of nearly 490,000 Claude users puts safety first, and Belgium's government collapses over the budget. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-14.mp3",
+    "bytes": 2450250,
+    "seconds": 306,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-13",
     "title": "Sunday 13 December: Tesla Holiday Update, GPT-6.3 Astra, Puigdemont returns",
     "summary": "Tesla's Holiday Update reaches owners and FSD heads to South America, OpenAI launches GPT-6.3 Astra, and Puigdemont returns to the Catalan parliament. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-15.mp3",
     "bytes": 2393826,
     "seconds": 299,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-14",
-    "title": "Saturday 14 November: Cybercab subscription terms, Starship Flight 15 launches, Anthropic IPO shuts out China",
-    "summary": "Leaked Cybercab terms say the car needs a paid monthly subscription, Starship Flight 15 launches but the booster skips its tower catch, and Anthropic's IPO banks exclude Chinese investors. Plus Bitcoin, Europe and a Carl Sagan quote. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-14.mp3",
-    "bytes": 2364155,
-    "seconds": 295,
     "voice": "Alice"
   }
 ]
