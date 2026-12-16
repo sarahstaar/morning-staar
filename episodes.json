@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Wednesday 16 December: EU approves Tesla Assisted Driving, OpenAI Skydive, Starship Flight 16 set for Sunday",
+    "summary": "EU countries back Tesla's supervised assisted driving across the bloc, OpenAI unveils its Skydive computer-use feature, and SpaceX sets Starship Flight 16 for 20 December with a double catch attempt. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-16.mp3",
+    "bytes": 2446913,
+    "seconds": 306,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-15",
     "title": "Tuesday 15 December: EU's Tesla FSD vote day, DeepSeek V4.1 Flash, UK blames Russia for energy cyberattack",
     "summary": "The EU could vote today on Tesla's supervised self-driving, DeepSeek releases an open-weights agent model, and Britain blames Russia's FSB for a cyberattack on its energy sector. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-17.mp3",
     "bytes": 2453387,
     "seconds": 307,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-16",
-    "title": "Monday 16 November: Anthropic IPO week, Starship after the catch, Prague protests",
-    "summary": "Anthropic's IPO enters its final week, SpaceX looks ahead after its first Starship catch, and hundreds of thousands march in Prague. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-16.mp3",
-    "bytes": 2130511,
-    "seconds": 266,
     "voice": "Alice"
   }
 ]
