@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Thursday 17 December: Robotaxi passes 15 million miles, cheaper BBC licence fee, EU scraps 2035 car ban",
+    "summary": "Tesla's Robotaxi counter passes fifteen million estimated miles, the UK replaces the TV licence with a £150 household fee, and MEPs vote to scrap the EU's 2035 combustion-engine ban. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-17.mp3",
+    "bytes": 2380455,
+    "seconds": 298,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-16",
     "title": "Wednesday 16 December: EU approves Tesla Assisted Driving, OpenAI Skydive, Starship Flight 16 set for Sunday",
     "summary": "EU countries back Tesla's supervised assisted driving across the bloc, OpenAI unveils its Skydive computer-use feature, and SpaceX sets Starship Flight 16 for 20 December with a double catch attempt. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-18.mp3",
     "bytes": 2383174,
     "seconds": 298,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-17",
-    "title": "Tuesday 17 November: Owner robotaxi trials, Vulcan rocket failure, EU Rwanda asylum plan",
-    "summary": "Musk hints at owner robotaxi trials next month, Nvidia slides ahead of results, ULA's Vulcan loses forty Amazon Leo satellites, and five EU countries plan Rwanda returns. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-17.mp3",
-    "bytes": 2453387,
-    "seconds": 307,
     "voice": "Alice"
   }
 ]
