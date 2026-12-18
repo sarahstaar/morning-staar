@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Friday 18 December: TikTok's record EU fine, Burnham's plan to scrap the Lords, Starship double-catch attempt",
+    "summary": "Tesla's private Robotaxi Supercharger in Austin and the European Supercharger round-up, Google's Gemini Titanium, the EU's €1.91 billion TikTok fine, Andy Burnham's elected-Senate plan and Starship Flight 16 lining up for Sunday. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-18.mp3",
+    "bytes": 2399886,
+    "seconds": 300,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-17",
     "title": "Thursday 17 December: Robotaxi passes 15 million miles, cheaper BBC licence fee, EU scraps 2035 car ban",
     "summary": "Tesla's Robotaxi counter passes fifteen million estimated miles, the UK replaces the TV licence with a £150 household fee, and MEPs vote to scrap the EU's 2035 combustion-engine ban. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-19.mp3",
     "bytes": 2179388,
     "seconds": 272,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Wednesday 18 November: Nvidia's record quarter, Anthropic's IPO stakes and Burnham's EU reset",
-    "summary": "Nvidia posts a record quarter under interim CEO Colette Kress, Amazon and Google's Anthropic stakes ahead of the IPO, Voyager 1 reaches one light-day, and Andy Burnham calls for a bolder UK–EU reset. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-18.mp3",
-    "bytes": 2383174,
-    "seconds": 298,
     "voice": "Alice"
   }
 ]

@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Friday 18 December: TikTok&#x27;s record EU fine, Burnham&#x27;s plan to scrap the Lords, Starship double-catch attempt</title>
+      <description>Tesla&#x27;s private Robotaxi Supercharger in Austin and the European Supercharger round-up, Google&#x27;s Gemini Titanium, the EU&#x27;s €1.91 billion TikTok fine, Andy Burnham&#x27;s elected-Senate plan and Starship Flight 16 lining up for Sunday. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s private Robotaxi Supercharger in Austin and the European Supercharger round-up, Google&#x27;s Gemini Titanium, the EU&#x27;s €1.91 billion TikTok fine, Andy Burnham&#x27;s elected-Senate plan and Starship Flight 16 lining up for Sunday. Read by Alice.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-18</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-18.mp3" length="2399886" type="audio/mpeg"/>
+      <itunes:duration>00:05:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thursday 17 December: Robotaxi passes 15 million miles, cheaper BBC licence fee, EU scraps 2035 car ban</title>
       <description>Tesla&#x27;s Robotaxi counter passes fifteen million estimated miles, the UK replaces the TV licence with a £150 household fee, and MEPs vote to scrap the EU&#x27;s 2035 combustion-engine ban. Read by Alice.</description>
       <itunes:summary>Tesla&#x27;s Robotaxi counter passes fifteen million estimated miles, the UK replaces the TV licence with a £150 household fee, and MEPs vote to scrap the EU&#x27;s 2035 combustion-engine ban. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-19</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-19.mp3" length="2179388" type="audio/mpeg"/>
       <itunes:duration>00:04:32</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 18 November: Nvidia&#x27;s record quarter, Anthropic&#x27;s IPO stakes and Burnham&#x27;s EU reset</title>
-      <description>Nvidia posts a record quarter under interim CEO Colette Kress, Amazon and Google&#x27;s Anthropic stakes ahead of the IPO, Voyager 1 reaches one light-day, and Andy Burnham calls for a bolder UK–EU reset. Read by Alice.</description>
-      <itunes:summary>Nvidia posts a record quarter under interim CEO Colette Kress, Amazon and Google&#x27;s Anthropic stakes ahead of the IPO, Voyager 1 reaches one light-day, and Andy Burnham calls for a bolder UK–EU reset. Read by Alice.</itunes:summary>
-      <pubDate>Wed, 18 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-18</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-18.mp3" length="2383174" type="audio/mpeg"/>
-      <itunes:duration>00:04:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
