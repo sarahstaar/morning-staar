@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Saturday 19 December: Tesla shares jump, Hungary lifts its Ukraine veto, Mistral 5 open models",
+    "summary": "Tesla's strong Friday close and Texas chip-lab grant, Mistral's new open-weight models, Starship Flight 16 cleared for Sunday, Andy Burnham's Senate plan, Hungary lifting its veto on Ukraine's EU talks, Moonshots' 2027 predictions and Saturday's Bitcoin price. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-19.mp3",
+    "bytes": 2465928,
+    "seconds": 308,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-18",
     "title": "Friday 18 December: TikTok's record EU fine, Burnham's plan to scrap the Lords, Starship double-catch attempt",
     "summary": "Tesla's private Robotaxi Supercharger in Austin and the European Supercharger round-up, Google's Gemini Titanium, the EU's €1.91 billion TikTok fine, Andy Burnham's elected-Senate plan and Starship Flight 16 lining up for Sunday. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-20.mp3",
     "bytes": 1890777,
     "seconds": 236,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-19",
-    "title": "Thursday 19 November: Anthropic's record IPO, OpenAI's GPT-6.2 and Tesla robotaxis at service centres",
-    "summary": "Anthropic raises over $81 billion in a record IPO ahead of its Nasdaq debut, OpenAI launches GPT-6.2 Astra and Sol, Tesla offers robotaxi rides to Austin service customers, and Europe looks ahead to the EU–UK summit. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-19.mp3",
-    "bytes": 2179388,
-    "seconds": 272,
     "voice": "Alice"
   }
 ]
