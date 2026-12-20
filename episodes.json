@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Sunday 20 December: Starship Flight 16 launch day, Google's Gemini Helium, Burnham's row over the King",
+    "summary": "Starship Flight 16's double-catch attempt tonight, Tesla's year-end picture, Google's Gemini Helium, Starlink's near-gigabit plans, the row over briefings against the King and Storm Diane across western Europe. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-20.mp3",
+    "bytes": 2364987,
+    "seconds": 296,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-19",
     "title": "Saturday 19 December: Tesla shares jump, Hungary lifts its Ukraine veto, Mistral 5 open models",
     "summary": "Tesla's strong Friday close and Texas chip-lab grant, Mistral's new open-weight models, Starship Flight 16 cleared for Sunday, Andy Burnham's Senate plan, Hungary lifting its veto on Ukraine's EU talks, Moonshots' 2027 predictions and Saturday's Bitcoin price. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-21.mp3",
     "bytes": 2425804,
     "seconds": 303,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-20",
-    "title": "Friday 20 November: Cybercab reaches Dallas, Anthropic starts trading and the UK–EU summit",
-    "summary": "Tesla's Cybercab overtakes the Model Y in its Texas fleet and opens public rides in Dallas, Anthropic's shares begin trading on the Nasdaq, and Andy Burnham heads to Brussels for the UK–EU summit. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-20.mp3",
-    "bytes": 1890777,
-    "seconds": 236,
     "voice": "Alice"
   }
 ]
