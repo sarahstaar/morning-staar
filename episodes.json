@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Monday 21 December: Starship scrubbed, Robotaxi passes 16 million miles, Microsoft speeds up post-quantum switch",
+    "summary": "SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla's Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-21.mp3",
+    "bytes": 2498734,
+    "seconds": 312,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-20",
     "title": "Sunday 20 December: Starship Flight 16 launch day, Google's Gemini Helium, Burnham's row over the King",
     "summary": "Starship Flight 16's double-catch attempt tonight, Tesla's year-end picture, Google's Gemini Helium, Starlink's near-gigabit plans, the row over briefings against the King and Storm Diane across western Europe. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-22.mp3",
     "bytes": 2301010,
     "seconds": 288,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-21",
-    "title": "Saturday 21 November: Optimus factory, a bruising week for Nvidia and the UK–EU deal",
-    "summary": "Giga Presses spotted at Tesla's Optimus factory, Nvidia's worst week since 2008, Anthropic's record IPO, and the UK and EU seal their post-Brexit reset. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-21.mp3",
-    "bytes": 2425804,
-    "seconds": 303,
     "voice": "Alice"
   }
 ]

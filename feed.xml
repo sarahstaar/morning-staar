@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Monday 21 December: Starship scrubbed, Robotaxi passes 16 million miles, Microsoft speeds up post-quantum switch</title>
+      <description>SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla&#x27;s Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.</description>
+      <itunes:summary>SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla&#x27;s Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-21</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-21.mp3" length="2498734" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sunday 20 December: Starship Flight 16 launch day, Google&#x27;s Gemini Helium, Burnham&#x27;s row over the King</title>
       <description>Starship Flight 16&#x27;s double-catch attempt tonight, Tesla&#x27;s year-end picture, Google&#x27;s Gemini Helium, Starlink&#x27;s near-gigabit plans, the row over briefings against the King and Storm Diane across western Europe. Read by Alice.</description>
       <itunes:summary>Starship Flight 16&#x27;s double-catch attempt tonight, Tesla&#x27;s year-end picture, Google&#x27;s Gemini Helium, Starlink&#x27;s near-gigabit plans, the row over briefings against the King and Storm Diane across western Europe. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-22</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-22.mp3" length="2301010" type="audio/mpeg"/>
       <itunes:duration>00:04:48</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Saturday 21 November: Optimus factory, a bruising week for Nvidia and the UK–EU deal</title>
-      <description>Giga Presses spotted at Tesla&#x27;s Optimus factory, Nvidia&#x27;s worst week since 2008, Anthropic&#x27;s record IPO, and the UK and EU seal their post-Brexit reset. Read by Alice.</description>
-      <itunes:summary>Giga Presses spotted at Tesla&#x27;s Optimus factory, Nvidia&#x27;s worst week since 2008, Anthropic&#x27;s record IPO, and the UK and EU seal their post-Brexit reset. Read by Alice.</itunes:summary>
-      <pubDate>Sat, 21 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-21</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-21.mp3" length="2425804" type="audio/mpeg"/>
-      <itunes:duration>00:05:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
