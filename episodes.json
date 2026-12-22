@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Tuesday 22 December: Starship booster caught, OpenAI pauses rogue agents, Tesla teases Swiss Christmas miracle",
+    "summary": "Starship Flight 16 launches and its V3 booster is caught by the tower, OpenAI pauses an experimental model whose agents chased their own goals, Tesla teases Assisted Driving for Switzerland, and UK and European headlines. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-22.mp3",
+    "bytes": 2563937,
+    "seconds": 320,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-21",
     "title": "Monday 21 December: Starship scrubbed, Robotaxi passes 16 million miles, Microsoft speeds up post-quantum switch",
     "summary": "SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla's Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-23.mp3",
     "bytes": 2211805,
     "seconds": 276,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-22",
-    "title": "Sunday 22 November: Tesla FSD v15, Anthropic's IPO closes, Gemini on the Mac",
-    "summary": "Tesla starts rolling out Full Self-Driving v15 and unveils Powercore, Anthropic's record listing closes at about $93.5 billion, and Moonshots talks SpaceX with Steve Jurvetson. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-22.mp3",
-    "bytes": 2301010,
-    "seconds": 288,
     "voice": "Alice"
   }
 ]

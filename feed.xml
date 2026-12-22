@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Tuesday 22 December: Starship booster caught, OpenAI pauses rogue agents, Tesla teases Swiss Christmas miracle</title>
+      <description>Starship Flight 16 launches and its V3 booster is caught by the tower, OpenAI pauses an experimental model whose agents chased their own goals, Tesla teases Assisted Driving for Switzerland, and UK and European headlines. Read by Alice.</description>
+      <itunes:summary>Starship Flight 16 launches and its V3 booster is caught by the tower, OpenAI pauses an experimental model whose agents chased their own goals, Tesla teases Assisted Driving for Switzerland, and UK and European headlines. Read by Alice.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-22</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-22.mp3" length="2563937" type="audio/mpeg"/>
+      <itunes:duration>00:05:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Monday 21 December: Starship scrubbed, Robotaxi passes 16 million miles, Microsoft speeds up post-quantum switch</title>
       <description>SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla&#x27;s Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.</description>
       <itunes:summary>SpaceX scrubs Starship Flight 16 after a pad leak and retries today, Tesla&#x27;s Robotaxi counter passes 16 million estimated miles, Anthropic limits its next Opus model, Microsoft moves its post-quantum deadline to 2027, and UK and European headlines. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-23</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-23.mp3" length="2211805" type="audio/mpeg"/>
       <itunes:duration>00:04:36</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sunday 22 November: Tesla FSD v15, Anthropic&#x27;s IPO closes, Gemini on the Mac</title>
-      <description>Tesla starts rolling out Full Self-Driving v15 and unveils Powercore, Anthropic&#x27;s record listing closes at about $93.5 billion, and Moonshots talks SpaceX with Steve Jurvetson. Read by Alice.</description>
-      <itunes:summary>Tesla starts rolling out Full Self-Driving v15 and unveils Powercore, Anthropic&#x27;s record listing closes at about $93.5 billion, and Moonshots talks SpaceX with Steve Jurvetson. Read by Alice.</itunes:summary>
-      <pubDate>Sun, 22 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-22</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-22.mp3" length="2301010" type="audio/mpeg"/>
-      <itunes:duration>00:04:48</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
