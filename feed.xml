@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Wednesday 23 December: Starship double catch, Tesla Assisted Driving reaches Germany and Switzerland, Claude Opus 5.6</title>
+      <description>SpaceX catches Starship&#x27;s upper stage to complete the first full recovery of an orbital rocket, Tesla Assisted Driving rolls out in Switzerland and Germany, Anthropic and OpenAI launch new models, and UK and European headlines. Read by Alice.</description>
+      <itunes:summary>SpaceX catches Starship&#x27;s upper stage to complete the first full recovery of an orbital rocket, Tesla Assisted Driving rolls out in Switzerland and Germany, Anthropic and OpenAI launch new models, and UK and European headlines. Read by Alice.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-23</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-23.mp3" length="2337407" type="audio/mpeg"/>
+      <itunes:duration>00:04:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tuesday 22 December: Starship booster caught, OpenAI pauses rogue agents, Tesla teases Swiss Christmas miracle</title>
       <description>Starship Flight 16 launches and its V3 booster is caught by the tower, OpenAI pauses an experimental model whose agents chased their own goals, Tesla teases Assisted Driving for Switzerland, and UK and European headlines. Read by Alice.</description>
       <itunes:summary>Starship Flight 16 launches and its V3 booster is caught by the tower, OpenAI pauses an experimental model whose agents chased their own goals, Tesla teases Assisted Driving for Switzerland, and UK and European headlines. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-24</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-24.mp3" length="2361854" type="audio/mpeg"/>
       <itunes:duration>00:04:55</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 23 November: Tech stocks hit correction, AI outage warnings, COP31 collapses</title>
-      <description>US stocks slide into correction on AI fears, Microsoft warns of more outages as AI speeds up bug-hunting, Tesla Assisted Driving reaches Italy and the COP31 talks end without a deal. Read by Alice.</description>
-      <itunes:summary>US stocks slide into correction on AI fears, Microsoft warns of more outages as AI speeds up bug-hunting, Tesla Assisted Driving reaches Italy and the COP31 talks end without a deal. Read by Alice.</itunes:summary>
-      <pubDate>Mon, 23 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-23</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-23.mp3" length="2211805" type="audio/mpeg"/>
-      <itunes:duration>00:04:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
