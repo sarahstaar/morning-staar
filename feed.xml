@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Thursday 24 December: Tesla delivers first private Cybercab, Claude scanner&#x27;s open-source patches, Apple security fix</title>
+      <description>Tesla hands over its first privately owned Cybercab and brings FSD v15 to Model S and X, Anthropic&#x27;s scanner tallies 21,000 open-source patches, Rocket Lab launches LOXSAT, Apple fixes an actively exploited iPhone flaw, and UK and European headlines. Read by Alice.</description>
+      <itunes:summary>Tesla hands over its first privately owned Cybercab and brings FSD v15 to Model S and X, Anthropic&#x27;s scanner tallies 21,000 open-source patches, Rocket Lab launches LOXSAT, Apple fixes an actively exploited iPhone flaw, and UK and European headlines. Read by Alice.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-24</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-24.mp3" length="2451717" type="audio/mpeg"/>
+      <itunes:duration>00:05:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wednesday 23 December: Starship double catch, Tesla Assisted Driving reaches Germany and Switzerland, Claude Opus 5.6</title>
       <description>SpaceX catches Starship&#x27;s upper stage to complete the first full recovery of an orbital rocket, Tesla Assisted Driving rolls out in Switzerland and Germany, Anthropic and OpenAI launch new models, and UK and European headlines. Read by Alice.</description>
       <itunes:summary>SpaceX catches Starship&#x27;s upper stage to complete the first full recovery of an orbital rocket, Tesla Assisted Driving rolls out in Switzerland and Germany, Anthropic and OpenAI launch new models, and UK and European headlines. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-25</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-25.mp3" length="2576689" type="audio/mpeg"/>
       <itunes:duration>00:05:22</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 24 November: Jensen Huang back at Nvidia, CrowdStrike buys Zscaler, EU&#x27;s new Russia sanctions</title>
-      <description>Nvidia reinstates Jensen Huang as CEO, CrowdStrike agrees a $44 billion deal for Zscaler, Musk talks Starlink in every Tesla and the EU unveils its 22nd sanctions package against Russia. Read by Alice.</description>
-      <itunes:summary>Nvidia reinstates Jensen Huang as CEO, CrowdStrike agrees a $44 billion deal for Zscaler, Musk talks Starlink in every Tesla and the EU unveils its 22nd sanctions package against Russia. Read by Alice.</itunes:summary>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-24</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-24.mp3" length="2361854" type="audio/mpeg"/>
-      <itunes:duration>00:04:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
