@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Saturday 26 December: Grok 4.8 heads for Tesla, the King's Christmas warning on AI, Iberia data breach",
+    "summary": "Musk's bigger Grok 4.8 model nears beta, OpenAI adds sound to ChatGPT, a Dutch court bans Meta's AI glasses, Iberia reports a lost-luggage data breach, the King's Christmas message on technology, plus Saturday's Tesla and Bitcoin prices. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-26.mp3",
+    "bytes": 2401980,
+    "seconds": 300,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-24",
     "title": "Thursday 24 December: Tesla delivers first private Cybercab, Claude scanner's open-source patches, Apple security fix",
     "summary": "Tesla hands over its first privately owned Cybercab and brings FSD v15 to Model S and X, Anthropic's scanner tallies 21,000 open-source patches, Rocket Lab launches LOXSAT, Apple fixes an actively exploited iPhone flaw, and UK and European headlines. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-26.mp3",
     "bytes": 2391322,
     "seconds": 299,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Wednesday 25 November: Tesla–SpaceX merger race, AI safety warnings, Spain votes Sunday",
-    "summary": "Tesla and SpaceX race to sign a merger by year-end, OpenAI and Anthropic staff raise alarms over frontier-model safety, and Spain heads to the polls on Sunday. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-25.mp3",
-    "bytes": 2576689,
-    "seconds": 322,
     "voice": "Alice"
   }
 ]
