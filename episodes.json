@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Sunday 27 December: Japan clears the way for wheel-free robotaxis, Serbia votes, Kyiv hit after the truce",
+    "summary": "Japan relaxes rules for driverless cars without steering wheels, Trump to sign the AI chip bill, a backdoor found in a Linux tool, Serbia's presidential election, Russian strikes on Kyiv after the Christmas truce and Finland's airspace protest. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-27.mp3",
+    "bytes": 2565189,
+    "seconds": 321,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-26",
     "title": "Saturday 26 December: Grok 4.8 heads for Tesla, the King's Christmas warning on AI, Iberia data breach",
     "summary": "Musk's bigger Grok 4.8 model nears beta, OpenAI adds sound to ChatGPT, a Dutch court bans Meta's AI glasses, Iberia reports a lost-luggage data breach, the King's Christmas message on technology, plus Saturday's Tesla and Bitcoin prices. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-27.mp3",
     "bytes": 2438756,
     "seconds": 305,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-11-26",
-    "title": "Thursday 26 November: Tesla Dallas Robotaxi expansion, GPT-6 designs proteins, EU summit on energy",
-    "summary": "Tesla widens its Dallas Robotaxi zone and cuts fares, OpenAI's GPT-6 designs working proteins, SpaceX gets approval for orbital data centres, and EU leaders meet on energy as Estonia shuts Russian border crossings. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-11-26.mp3",
-    "bytes": 2391322,
-    "seconds": 299,
     "voice": "Alice"
   }
 ]

@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Sunday 27 December: Japan clears the way for wheel-free robotaxis, Serbia votes, Kyiv hit after the truce</title>
+      <description>Japan relaxes rules for driverless cars without steering wheels, Trump to sign the AI chip bill, a backdoor found in a Linux tool, Serbia&#x27;s presidential election, Russian strikes on Kyiv after the Christmas truce and Finland&#x27;s airspace protest. Read by Alice.</description>
+      <itunes:summary>Japan relaxes rules for driverless cars without steering wheels, Trump to sign the AI chip bill, a backdoor found in a Linux tool, Serbia&#x27;s presidential election, Russian strikes on Kyiv after the Christmas truce and Finland&#x27;s airspace protest. Read by Alice.</itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-27</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-27.mp3" length="2565189" type="audio/mpeg"/>
+      <itunes:duration>00:05:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Saturday 26 December: Grok 4.8 heads for Tesla, the King&#x27;s Christmas warning on AI, Iberia data breach</title>
       <description>Musk&#x27;s bigger Grok 4.8 model nears beta, OpenAI adds sound to ChatGPT, a Dutch court bans Meta&#x27;s AI glasses, Iberia reports a lost-luggage data breach, the King&#x27;s Christmas message on technology, plus Saturday&#x27;s Tesla and Bitcoin prices. Read by Alice.</description>
       <itunes:summary>Musk&#x27;s bigger Grok 4.8 model nears beta, OpenAI adds sound to ChatGPT, a Dutch court bans Meta&#x27;s AI glasses, Iberia reports a lost-luggage data breach, the King&#x27;s Christmas message on technology, plus Saturday&#x27;s Tesla and Bitcoin prices. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-27</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-27.mp3" length="2438756" type="audio/mpeg"/>
       <itunes:duration>00:05:05</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thursday 26 November: Tesla Dallas Robotaxi expansion, GPT-6 designs proteins, EU summit on energy</title>
-      <description>Tesla widens its Dallas Robotaxi zone and cuts fares, OpenAI&#x27;s GPT-6 designs working proteins, SpaceX gets approval for orbital data centres, and EU leaders meet on energy as Estonia shuts Russian border crossings. Read by Alice.</description>
-      <itunes:summary>Tesla widens its Dallas Robotaxi zone and cuts fares, OpenAI&#x27;s GPT-6 designs working proteins, SpaceX gets approval for orbital data centres, and EU leaders meet on energy as Estonia shuts Russian border crossings. Read by Alice.</itunes:summary>
-      <pubDate>Thu, 26 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-26</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-26.mp3" length="2391322" type="audio/mpeg"/>
-      <itunes:duration>00:04:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
