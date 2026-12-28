@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Monday 28 December: Tesla tap-to-park, ISS pump repair, Serbia&#x27;s new president</title>
+      <description>Tesla&#x27;s FSD v15.2 brings tap-to-park, astronauts swap a failed ISS coolant pump, VodafoneThree reports a cyberattack, and Serbia elects student-backed Radomir Saičić as president. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s FSD v15.2 brings tap-to-park, astronauts swap a failed ISS coolant pump, VodafoneThree reports a cyberattack, and Serbia elects student-backed Radomir Saičić as president. Read by Alice.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-28</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-28.mp3" length="2473656" type="audio/mpeg"/>
+      <itunes:duration>00:05:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sunday 27 December: Japan clears the way for wheel-free robotaxis, Serbia votes, Kyiv hit after the truce</title>
       <description>Japan relaxes rules for driverless cars without steering wheels, Trump to sign the AI chip bill, a backdoor found in a Linux tool, Serbia&#x27;s presidential election, Russian strikes on Kyiv after the Christmas truce and Finland&#x27;s airspace protest. Read by Alice.</description>
       <itunes:summary>Japan relaxes rules for driverless cars without steering wheels, Trump to sign the AI chip bill, a backdoor found in a Linux tool, Serbia&#x27;s presidential election, Russian strikes on Kyiv after the Christmas truce and Finland&#x27;s airspace protest. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-28</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-28.mp3" length="2332570" type="audio/mpeg"/>
       <itunes:duration>00:04:52</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday 27 November: Texas Cybercab roster passes 1,000, Anthropic rewrites its API in Rust, EU budget summit ends without a deal</title>
-      <description>Tesla&#x27;s Texas robotaxi roster tops 1,100 Cybercabs, Anthropic&#x27;s Claude agents move its API to Rust, SpaceX gets FCC approval for Starmind, and EU leaders fail to agree a budget. Plus the European Supercharger round-up. Read by Alice.</description>
-      <itunes:summary>Tesla&#x27;s Texas robotaxi roster tops 1,100 Cybercabs, Anthropic&#x27;s Claude agents move its API to Rust, SpaceX gets FCC approval for Starmind, and EU leaders fail to agree a budget. Plus the European Supercharger round-up. Read by Alice.</itunes:summary>
-      <pubDate>Fri, 27 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-27</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-27.mp3" length="2438756" type="audio/mpeg"/>
-      <itunes:duration>00:05:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
