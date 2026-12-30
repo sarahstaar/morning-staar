@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Wednesday 30 December: Gemini code stolen, FSD v15.2.1, Putin apologises to Finland</title>
+      <description>Hackers steal Gemini model code from a Google test environment, Tesla finishes FSD v15.2.1 and Norway has a record electric year, plus the ISS pump repair and UK and European news. Read by Alice.</description>
+      <itunes:summary>Hackers steal Gemini model code from a Google test environment, Tesla finishes FSD v15.2.1 and Norway has a record electric year, plus the ISS pump repair and UK and European news. Read by Alice.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-30</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-30.mp3" length="2585884" type="audio/mpeg"/>
+      <itunes:duration>00:05:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tuesday 29 December: US strikes on Cuba, Tesla in Sweden, third ISS spacewalk</title>
       <description>Europe reacts to US strikes on Havana, Tesla&#x27;s Assisted Driving rolls out in Sweden, Nvidia plans its own frontier models, and astronauts head out for a third ISS cooling-loop repair. Read by Alice.</description>
       <itunes:summary>Europe reacts to US strikes on Havana, Tesla&#x27;s Assisted Driving rolls out in Sweden, Nvidia plans its own frontier models, and astronauts head out for a third ISS cooling-loop repair. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-11-30</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-30.mp3" length="2238972" type="audio/mpeg"/>
       <itunes:duration>00:04:40</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sunday 29 November: Tesla buys EMAG, Google wants more SpaceX compute, Spain votes</title>
-      <description>Tesla moves to buy German robot-parts maker EMAG, Google eyes more SpaceX computing power, Cygnus launches to the ISS and Spain holds a snap election. Read by Alice.</description>
-      <itunes:summary>Tesla moves to buy German robot-parts maker EMAG, Google eyes more SpaceX computing power, Cygnus launches to the ISS and Spain holds a snap election. Read by Alice.</itunes:summary>
-      <pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-29</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-29.mp3" length="2403201" type="audio/mpeg"/>
-      <itunes:duration>00:05:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
