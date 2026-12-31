@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Thursday 31 December: Giga Shanghai&#x27;s million, Oracle&#x27;s $16bn chip loan, New Year Honours</title>
+      <description>Tesla&#x27;s Shanghai plant builds a million cars in a year and Musk talks up Giga Berlin, Oracle borrows for OpenAI chips, plus a Ukraine prisoner swap, the New Year Honours and the EU&#x27;s deforestation rules. Read by Alice.</description>
+      <itunes:summary>Tesla&#x27;s Shanghai plant builds a million cars in a year and Musk talks up Giga Berlin, Oracle borrows for OpenAI chips, plus a Ukraine prisoner swap, the New Year Honours and the EU&#x27;s deforestation rules. Read by Alice.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2026-12-31</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-31.mp3" length="2463002" type="audio/mpeg"/>
+      <itunes:duration>00:05:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wednesday 30 December: Gemini code stolen, FSD v15.2.1, Putin apologises to Finland</title>
       <description>Hackers steal Gemini model code from a Google test environment, Tesla finishes FSD v15.2.1 and Norway has a record electric year, plus the ISS pump repair and UK and European news. Read by Alice.</description>
       <itunes:summary>Hackers steal Gemini model code from a Google test environment, Tesla finishes FSD v15.2.1 and Norway has a record electric year, plus the ISS pump repair and UK and European news. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-12-01</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-01.mp3" length="2203627" type="audio/mpeg"/>
       <itunes:duration>00:04:35</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 30 November: Spain swings right, Tesla Robotaxi hints for Europe, Cygnus heads to the ISS</title>
-      <description>Spain&#x27;s conservatives and Vox win a majority as Sánchez concedes, firmware hints at Tesla Robotaxi zones in nine European cities, and Cygnus launches to the space station. Read by Alice.</description>
-      <itunes:summary>Spain&#x27;s conservatives and Vox win a majority as Sánchez concedes, firmware hints at Tesla Robotaxi zones in nine European cities, and Cygnus launches to the space station. Read by Alice.</itunes:summary>
-      <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-11-30</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-11-30.mp3" length="2238972" type="audio/mpeg"/>
-      <itunes:duration>00:04:40</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
