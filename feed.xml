@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Friday 1 January: Tesla&#x27;s 2026 in review, Anthropic fends off hackers, Artemis III fuelling test</title>
+      <description>Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.</description>
+      <itunes:summary>Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2027-01-01</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2027-01-01.mp3" length="2585667" type="audio/mpeg"/>
+      <itunes:duration>00:05:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thursday 31 December: Giga Shanghai&#x27;s million, Oracle&#x27;s $16bn chip loan, New Year Honours</title>
       <description>Tesla&#x27;s Shanghai plant builds a million cars in a year and Musk talks up Giga Berlin, Oracle borrows for OpenAI chips, plus a Ukraine prisoner swap, the New Year Honours and the EU&#x27;s deforestation rules. Read by Alice.</description>
       <itunes:summary>Tesla&#x27;s Shanghai plant builds a million cars in a year and Musk talks up Giga Berlin, Oracle borrows for OpenAI chips, plus a Ukraine prisoner swap, the New Year Honours and the EU&#x27;s deforestation rules. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-12-02</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-02.mp3" length="2306269" type="audio/mpeg"/>
       <itunes:duration>00:04:48</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 1 December: Anthropic slows down, FSD v15 first look, Sarkozy loses appeal</title>
-      <description>Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.</description>
-      <itunes:summary>Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.</itunes:summary>
-      <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-12-01</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-01.mp3" length="2203627" type="audio/mpeg"/>
-      <itunes:duration>00:04:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

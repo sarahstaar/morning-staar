@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Friday 1 January: Tesla's 2026 in review, Anthropic fends off hackers, Artemis III fuelling test",
+    "summary": "Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2027-01-01.mp3",
+    "bytes": 2585667,
+    "seconds": 323,
+    "voice": "Alice"
+  },
+  {
     "date": "2026-12-31",
     "title": "Thursday 31 December: Giga Shanghai's million, Oracle's $16bn chip loan, New Year Honours",
     "summary": "Tesla's Shanghai plant builds a million cars in a year and Musk talks up Giga Berlin, Oracle borrows for OpenAI chips, plus a Ukraine prisoner swap, the New Year Honours and the EU's deforestation rules. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-02.mp3",
     "bytes": 2306269,
     "seconds": 288,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Tuesday 1 December: Anthropic slows down, FSD v15 first look, Sarkozy loses appeal",
-    "summary": "Anthropic delays training its next AI model by at least six weeks for safety, an early look at Tesla FSD v15, and Sarkozy loses his appeal in France. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-01.mp3",
-    "bytes": 2203627,
-    "seconds": 275,
     "voice": "Alice"
   }
 ]
