@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Saturday 2 January: Tesla delivery day, AI bank attacks in Europe, NASA law signed</title>
+      <description>Tesla reports Q4 deliveries today after a record year in France; European banks curb online services amid AI-enabled cyberattacks; the 2026 NASA Authorization Act becomes law; plus TSLA and Bitcoin prices. Read by Alice.</description>
+      <itunes:summary>Tesla reports Q4 deliveries today after a record year in France; European banks curb online services amid AI-enabled cyberattacks; the 2026 NASA Authorization Act becomes law; plus TSLA and Bitcoin prices. Read by Alice.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-staar-2027-01-02</guid>
+      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2027-01-02.mp3" length="2400068" type="audio/mpeg"/>
+      <itunes:duration>00:05:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Friday 1 January: Tesla&#x27;s 2026 in review, Anthropic fends off hackers, Artemis III fuelling test</title>
       <description>Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.</description>
       <itunes:summary>Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.</itunes:summary>
@@ -329,17 +340,6 @@
       <guid isPermaLink="false">morning-staar-2026-12-03</guid>
       <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-03.mp3" length="2353677" type="audio/mpeg"/>
       <itunes:duration>00:04:54</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 2 December: Tesla soars in France, Claude cracks lattice maths, Sánchez steps down</title>
-      <description>Tesla&#x27;s French registrations jump almost 480 percent, Anthropic&#x27;s models find a new theoretical attack on quantum-safe cryptography, and Pedro Sánchez quits as Spain&#x27;s Socialist leader. Read by Alice.</description>
-      <itunes:summary>Tesla&#x27;s French registrations jump almost 480 percent, Anthropic&#x27;s models find a new theoretical attack on quantum-safe cryptography, and Pedro Sánchez quits as Spain&#x27;s Socialist leader. Read by Alice.</itunes:summary>
-      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-staar-2026-12-02</guid>
-      <enclosure url="https://sarahstaar.github.io/morning-staar/episodes/2026-12-02.mp3" length="2306269" type="audio/mpeg"/>
-      <itunes:duration>00:04:48</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

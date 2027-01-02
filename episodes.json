@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Saturday 2 January: Tesla delivery day, AI bank attacks in Europe, NASA law signed",
+    "summary": "Tesla reports Q4 deliveries today after a record year in France; European banks curb online services amid AI-enabled cyberattacks; the 2026 NASA Authorization Act becomes law; plus TSLA and Bitcoin prices. Read by Alice.",
+    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2027-01-02.mp3",
+    "bytes": 2400068,
+    "seconds": 300,
+    "voice": "Alice"
+  },
+  {
     "date": "2027-01-01",
     "title": "Friday 1 January: Tesla's 2026 in review, Anthropic fends off hackers, Artemis III fuelling test",
     "summary": "Tesla looks back on 2026 as its shares post a yearly fall, France overtakes Germany for Superchargers, Anthropic confirms failed cyberattacks, and NASA readies Artemis III for a fuelling test. Read by Alice.",
@@ -258,15 +267,6 @@
     "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-03.mp3",
     "bytes": 2353677,
     "seconds": 294,
-    "voice": "Alice"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Wednesday 2 December: Tesla soars in France, Claude cracks lattice maths, Sánchez steps down",
-    "summary": "Tesla's French registrations jump almost 480 percent, Anthropic's models find a new theoretical attack on quantum-safe cryptography, and Pedro Sánchez quits as Spain's Socialist leader. Read by Alice.",
-    "audio_url": "https://sarahstaar.github.io/morning-staar/episodes/2026-12-02.mp3",
-    "bytes": 2306269,
-    "seconds": 288,
     "voice": "Alice"
   }
 ]
